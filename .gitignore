@@ -3,3 +3,6 @@ supersymmetry_10pct.csv supersymmetry_50pct.csv supersymmetry_dataset.csv
 *.mtx
 *.swp
 *.swo
+data/
+supersymmetry_10pct.csv supersymmetry_50pct.csv supersymmetry_dataset.csv
+*.mtx
