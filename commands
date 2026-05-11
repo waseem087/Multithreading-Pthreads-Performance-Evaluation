@@ -1,0 +1,26 @@
+# ===== TASK 1 (Already working) =====
+./22i-1226-B-TASK1-V1 supersymmetry_dataset.csv
+./22i-1226-B-TASK1-V2 supersymmetry_dataset.csv 4
+./22i-1226-B-TASK1-V3 supersymmetry_dataset.csv 4
+
+# ===== TASK 2 =====
+# Compile
+gcc -Wall -O3 -o 22i-1226-B-TASK2-V1 22i-1226-B-TASK2-V1.c -lpthread -lm
+gcc -Wall -O3 -o 22i-1226-B-TASK2-V2 22i-1226-B-TASK2-V2.c -lpthread -lm
+gcc -Wall -O3 -o 22i-1226-B-TASK2-V3 22i-1226-B-TASK2-V3.c -lpthread -lm
+
+# Execute (replace with your actual .mtx file path)
+./22i-1226-B-TASK2-V1 data/webbase-1M/webbase-1M.mtx
+./22i-1226-B-TASK2-V2 data/webbase-1M/webbase-1M.mtx 4
+./22i-1226-B-TASK2-V3 data/webbase-1M/webbase-1M.mtx 4
+
+# ===== TASK 3 =====
+# Compile
+gcc -Wall -O3 -o 22i-1226-B-TASK3-V1 22i-1226-B-TASK3-V1.c -lpthread -lm
+gcc -Wall -O3 -o 22i-1226-B-TASK3-V2 22i-1226-B-TASK3-V2.c -lpthread -lm
+gcc -Wall -O3 -o 22i-1226-B-TASK3-V3 22i-1226-B-TASK3-V3.c -lpthread -lm
+
+# Execute (replace with your actual .txt file path)
+./22i-1226-B-TASK3-V1 data/web-Google.txt
+./22i-1226-B-TASK3-V2 data/web-Google.txt 4
+./22i-1226-B-TASK3-V3 data/web-Google.txt 4
